@@ -15,7 +15,8 @@ This lab simulates a multi-site corporate network divided into two core regions 
 ## 🗺️ Network Topology
 
 > *Place your topology screenshot in an `images/` directory and link it below:*
-> `![Network Topology](images/topology.png)`
+> <img width="903" height="535" alt="image" src="https://github.com/user-attachments/assets/b531f063-9a64-4caf-948a-3f6fd641e637" />
+
 
 ### Architecture Highlights
 * **Routers:** 6 Cisco IOS routers (`R1` – `R6`)[cite: 1]
